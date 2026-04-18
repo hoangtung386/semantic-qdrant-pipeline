@@ -1,8 +1,7 @@
 .env
-data/raw/
-data/processed/
-data/chunks/
+data
 __pycache__/
 *.pyc
 .venv/
 uv.lock
+REFACTORING_GUIDE.md
