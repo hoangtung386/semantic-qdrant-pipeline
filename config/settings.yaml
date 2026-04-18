@@ -1,0 +1,24 @@
+# --- Chunking ---
+chunking:
+  method: semantic          # semantic | recursive | sentence
+  embedding_model: "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
+  breakpoint_threshold_type: percentile  # percentile | standard_deviation | interquartile
+  breakpoint_threshold_amount: 95
+  min_chunk_size: 100       # tokens
+  max_chunk_size: 1000
+
+# --- Embedding ---
+embedding:
+  model: "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
+  batch_size: 64
+  vector_size: 768
+
+# --- Qdrant ---
+qdrant:
+  collection_name: "documents"
+  distance: Cosine          # Cosine | Dot | Euclid
+
+# --- Pipeline ---
+pipeline:
+  checkpoint_dir: "data/checkpoints"
+  log_level: INFO
